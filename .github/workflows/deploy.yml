@@ -33,8 +33,8 @@ jobs:
         env:
           API_TOKEN_GITHUB: ${{ secrets.API_TOKEN_GITHUB }}
         with:
-          source-directory: 'dist/blog/browser'  # Replace 'blog' with your angular project name
-          destination-github-username: 'YOUR_GITHUB_USERNAME'
-          destination-repository-name: 'YOUR_TARGET_REPO_NAME'
-          user-email: 'your-email@example.com'
+          source-directory: 'dist/my-app/browser'  # Replace 'blog' with your angular project name
+          destination-github-username: 'MonoMarkhor'
+          destination-repository-name: 'MonoMarkor.github.io'
+          user-email: 'backup.mma8@gmail.com'
           target-branch: 'main'
