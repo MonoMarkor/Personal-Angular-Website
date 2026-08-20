@@ -26,6 +26,7 @@ jobs:
         run: |
           npm ci
           npx ng build --configuration production
+          cp dist/my-app/browser/index.html dist/my-app/browser/404.html
 
       # 4. Push dist folder contents to the target repository
       - name: Push to Destination Repository
