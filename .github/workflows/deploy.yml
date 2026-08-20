@@ -1,0 +1,40 @@
+name: Build and Push Angular App
+
+on:
+  push:
+    branches:
+      - main  # Triggers when you push to main (change to 'master' if needed)
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout source code
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      # 2. Setup Node.js environment
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      # 3. Install dependencies and build Angular app
+      - name: Install & Build
+        run: |
+          npm ci
+          npx ng build --configuration production
+
+      # 4. Push dist folder contents to the target repository
+      - name: Push to Destination Repository
+        uses: cpina/github-action-push-to-another-repository@main
+        env:
+          API_TOKEN_GITHUB: ${{ secrets.API_TOKEN_GITHUB }}
+        with:
+          source-directory: 'dist/blog/browser'  # Replace 'blog' with your angular project name
+          destination-github-username: 'YOUR_GITHUB_USERNAME'
+          destination-repository-name: 'YOUR_TARGET_REPO_NAME'
+          user-email: 'your-email@example.com'
+          target-branch: 'main'
