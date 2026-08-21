@@ -9,8 +9,8 @@ import { Component } from '@angular/core';
 })
 export class ContactComponent {
 contacts = [
-    { label: 'GitHub', link: 'https://github.com/yourusername', icon: 'github' },
-    { label: 'Email', link: 'mailto:you@example.com', icon: 'email' },
-    { label: 'LinkedIn', link: 'https://linkedin.com/in/yourusername', icon: 'linkedin' }
+    { label: 'GitHub', link: 'https://github.com/MonoMarkor', icon: 'github' },
+    { label: 'Email', link: 'mailto:backup.mma8@gmail.com', icon: 'email' },
+    { label: 'LinkedIn', link: 'https://www.linkedin.com/in/mo8z', icon: 'linkedin' }
   ];
 }
