@@ -1,0 +1,12 @@
+.arabic-text {
+  font-family: 'Noto Naskh Arabic', 'Courier New', monospace;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.post-content img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 2px solid #00ff9c;
+  margin: 20px 0;
+}

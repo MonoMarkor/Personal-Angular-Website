@@ -25,6 +25,7 @@ jobs:
       - name: Install & Build
         run: |
           npm ci
+          npm run generate-blogs
           npx ng build --configuration production
           cp dist/my-app/browser/index.html dist/my-app/browser/404.html
 
