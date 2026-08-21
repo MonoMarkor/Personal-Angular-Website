@@ -1,12 +1,25 @@
-.arabic-text {
+:host ::ng-deep .arabic-text {
   font-family: 'Noto Naskh Arabic', 'Courier New', monospace;
   font-size: 18px;
   line-height: 1.8;
 }
 
-.post-content img {
-  max-width: 100%;
+:host ::ng-deep .post-content img {
+  max-width: 51%;
   border-radius: 8px;
   border: 2px solid #00ff9c;
   margin: 20px 0;
+}
+
+:host ::ng-deep .post-content pre {
+  background-color: #0d1117;
+  max-width: 51%;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+:host ::ng-deep .post-content pre code {
+  font-size: 14px;
+  line-height: 1.5;
 }
