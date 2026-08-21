@@ -1,1 +1,24 @@
-<p>projects works!</p>
+<section class="projects">
+  <h2 class="section-title">~/projects</h2>
+  <div class="projects-grid">
+    <div class="project-card" *ngFor="let project of projects" (click)="openProject(project)">
+      <img [src]="project.image" [alt]="project.title" class="project-img">
+      <p class="project-title">{{ project.title }}</p>
+    </div>
+  </div>
+</section>
+
+<div class="overlay" *ngIf="selectedProject" (click)="closeProject()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <h3>{{ selectedProject.title }}</h3>
+    <p class="modal-label">Goal</p>
+    <p>{{ selectedProject.goal }}</p>
+    <p class="modal-label">Tech Stack</p>
+    <p>{{ selectedProject.tech }}</p>
+    <div class="modal-links">
+      <a [href]="selectedProject.demoLink" target="_blank">Live Demo</a>
+      <a [href]="selectedProject.githubLink" target="_blank">GitHub</a>
+    </div>
+    <button class="close-btn" (click)="closeProject()">close</button>
+  </div>
+</div>

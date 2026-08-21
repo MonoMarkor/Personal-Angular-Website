@@ -1,0 +1,23 @@
+<section class="work-experience">
+  <h2 class="section-title">~/work-experience</h2>
+  <div class="exp-grid">
+    <div class="exp-card" *ngFor="let exp of experienceList" [style.background-image]="'url(' + exp.image + ')'" (click)="openExp(exp)">
+      <div class="exp-overlay">
+        <p class="exp-meta">{{ exp.years }} · {{ exp.location }}</p>
+        <p class="exp-role">{{ exp.role }}</p>
+        <p class="exp-field">{{ exp.field }}</p>
+        <p class="exp-company">{{ exp.company }}</p>
+      </div>
+      <button class="exp-btn">+</button>
+    </div>
+  </div>
+</section>
+
+<div class="overlay" *ngIf="selectedExp" (click)="closeExp()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <h3>{{ selectedExp.role }}</h3>
+    <p class="modal-company">{{ selectedExp.company }} · {{ selectedExp.years }}</p>
+    <p class="modal-summary">{{ selectedExp.summary }}</p>
+    <button class="close-btn" (click)="closeExp()">close</button>
+  </div>
+</div>

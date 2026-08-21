@@ -1,0 +1,39 @@
+.contact {
+  padding: 60px 40px;
+}
+
+.section-title {
+  font-family: 'Courier New', monospace;
+  color: #00ff9c;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Courier New', monospace;
+  color: #c9d1d9;
+  text-decoration: none;
+  border: 1px solid #00ff9c;
+  padding: 10px 18px;
+  border-radius: 4px;
+}
+
+.contact-item:hover {
+  background-color: #00ff9c;
+  color: #0d1117;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}

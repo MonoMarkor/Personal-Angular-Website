@@ -1,0 +1,27 @@
+.languages {
+  background-color: #000000;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.section-title {
+  font-family: 'Courier New', monospace;
+  color: #00ff9c;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.lang-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.lang-item {
+  font-family: 'Courier New', monospace;
+  color: #c9d1d9;
+  border: 1px solid #00ff9c;
+  padding: 8px 16px;
+  border-radius: 4px;
+}

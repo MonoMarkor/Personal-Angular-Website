@@ -1,0 +1,37 @@
+.tech-stack {
+  padding: 60px 40px;
+}
+
+.section-title {
+  font-family: 'Courier New', monospace;
+  color: #00ff9c;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.category {
+  margin-bottom: 24px;
+}
+
+.category-title {
+  font-family: 'Courier New', monospace;
+  color: #00ff9c;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.item-list {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.item {
+  font-family: 'Courier New', monospace;
+  color: #c9d1d9;
+  border: 1px solid #00ff9c;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+}

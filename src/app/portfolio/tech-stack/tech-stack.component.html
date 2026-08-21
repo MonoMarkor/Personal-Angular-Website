@@ -1,1 +1,9 @@
-<p>tech-stack works!</p>
+<section class="tech-stack">
+  <h2 class="section-title">~/tech_stack</h2>
+  <div class="category" *ngFor="let category of categories">
+    <p class="category-title">{{ category.title }}</p>
+    <ul class="item-list">
+      <li *ngFor="let item of category.items" class="item">{{ item }}</li>
+    </ul>
+  </div>
+</section>
