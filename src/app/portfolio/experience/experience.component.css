@@ -1,24 +1,29 @@
 .work-experience {
-  padding: 60px 40px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--section-padding);
 }
 
 .section-title {
-  font-family: 'Courier New', monospace;
-  color: #00ff9c;
-  font-size: 24px;
-  margin-bottom: 30px;
+  font-family: var(--font-mono);
+  color: var(--color-accent);
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 28px;
 }
 
 .exp-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 340px));
+  justify-content: start;
+  gap: 24px;
 }
 
 .exp-card {
   position: relative;
-  height: 220px;
-  border-radius: 10px;
+  height: 200px;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -30,110 +35,126 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  padding: 20px;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+  height: 75%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.65) 55%, rgba(0, 0, 0, 0) 100%);
   box-sizing: border-box;
 }
 
 .exp-meta {
-  font-family: 'Courier New', monospace;
-  color: #00ff9c;
-  font-size: 12px;
-  letter-spacing: 1px;
-  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  margin: 0 0 6px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 .exp-role {
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-sans);
   color: #ffffff;
-  font-size: 22px;
-  font-weight: bold;
-  margin-bottom: 4px;
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 .exp-field {
-  font-family: 'Courier New', monospace;
-  color: #00ff9c;
-  font-size: 14px;
-  margin-bottom: 4px;
+  font-family: var(--font-sans);
+  color: #ffffff;
+  font-size: 13px;
+  margin: 0 0 4px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 .exp-company {
-  font-family: 'Courier New', monospace;
-  color: #c9d1d9;
-  font-size: 13px;
+  font-family: var(--font-sans);
+  color: #f0efe9;
+  font-size: 12px;
+  margin: 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 .exp-btn {
   position: absolute;
-  bottom: 20px;
-  right: 20px;
-  width: 34px;
-  height: 34px;
+  top: 14px;
+  right: 14px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
-  background-color: rgba(0, 0, 0, 0.6);
-  border: 1px solid #00ff9c;
-  color: #00ff9c;
-  font-size: 18px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  font-size: 16px;
   cursor: pointer;
+  backdrop-filter: blur(2px);
 }
 
 .exp-btn:hover {
-  background-color: #00ff9c;
-  color: #0d1117;
+  background-color: #ffffff;
+  color: var(--color-text);
 }
 
 .overlay {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.7);
+  inset: 0;
+  background-color: var(--color-overlay);
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 20px;
   z-index: 200;
 }
 
 .modal {
-  background-color: #0d1117;
-  border: 2px solid #00ff9c;
-  border-radius: 8px;
-  padding: 30px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 28px;
   max-width: 450px;
-  font-family: 'Courier New', monospace;
-  color: #c9d1d9;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  font-family: var(--font-sans);
+  color: var(--color-text);
 }
 
 .modal h3 {
-  color: #00ff9c;
-  font-size: 22px;
-  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  color: var(--color-accent);
+  font-size: 19px;
+  font-weight: 500;
+  margin: 0 0 6px;
 }
 
 .modal-company {
-  color: #c9d1d9;
+  color: var(--color-text-muted);
   font-size: 13px;
-  margin-bottom: 16px;
+  margin: 0 0 16px;
 }
 
 .modal-summary {
   line-height: 1.6;
+  margin: 0;
+  white-space: pre-line;
 }
 
 .close-btn {
-  margin-top: 24px;
+  margin-top: 22px;
   background: none;
-  border: 1px solid #c9d1d9;
-  color: #c9d1d9;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
   padding: 6px 14px;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-sans);
+  font-size: 13px;
 }
 
 .close-btn:hover {
-  border-color: #00ff9c;
-  color: #00ff9c;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }

@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 
-import { BlogServiceService } from './blog-service.service';
+import { BlogServiceService } from './blog.service';
 
 describe('BlogServiceService', () => {
   let service: BlogServiceService;

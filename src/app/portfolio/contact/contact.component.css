@@ -1,17 +1,20 @@
 .contact {
-  padding: 60px 40px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--section-padding);
 }
 
 .section-title {
-  font-family: 'Courier New', monospace;
-  color: #00ff9c;
-  font-size: 24px;
-  margin-bottom: 30px;
+  font-family: var(--font-mono);
+  color: var(--color-accent);
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 28px;
 }
 
 .contact-links {
   display: flex;
-  gap: 20px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
@@ -19,21 +22,23 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: 'Courier New', monospace;
-  color: #c9d1d9;
+  font-family: var(--font-sans);
+  color: var(--color-text);
   text-decoration: none;
-  border: 1px solid #00ff9c;
+  border: 1px solid var(--color-border);
   padding: 10px 18px;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  transition: border-color var(--transition), color var(--transition);
 }
 
 .contact-item:hover {
-  background-color: #00ff9c;
-  color: #0d1117;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .icon {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
   fill: currentColor;
 }

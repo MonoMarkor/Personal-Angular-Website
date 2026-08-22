@@ -1,4 +1,37 @@
 <nav class="floating-nav">
   <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-btn">~/</a>
   <a routerLink="/blog" routerLinkActive="active" class="nav-btn">~/blog</a>
+
+  <button
+    type="button"
+    class="theme-toggle"
+    (click)="toggleTheme()"
+    [attr.aria-pressed]="isDarkMode"
+    [attr.aria-label]="isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'">
+
+    <!-- Sun: shown in light mode -->
+    <svg *ngIf="!isDarkMode" class="icon-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="5" fill="currentColor" />
+      <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <line x1="12" y1="1.5" x2="12" y2="4" />
+        <line x1="12" y1="20" x2="12" y2="22.5" />
+        <line x1="1.5" y1="12" x2="4" y2="12" />
+        <line x1="20" y1="12" x2="22.5" y2="12" />
+        <line x1="4.4" y1="4.4" x2="6.1" y2="6.1" />
+        <line x1="17.9" y1="17.9" x2="19.6" y2="19.6" />
+        <line x1="4.4" y1="19.6" x2="6.1" y2="17.9" />
+        <line x1="17.9" y1="6.1" x2="19.6" y2="4.4" />
+      </g>
+    </svg>
+
+    <!-- Full moon: shown in dark mode -->
+    <svg *ngIf="isDarkMode" class="icon-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
+      <circle cx="9" cy="9" r="1.7" fill="currentColor" opacity="0.55" />
+      <circle cx="15.2" cy="10.3" r="1" fill="currentColor" opacity="0.5" />
+      <circle cx="10.3" cy="15" r="1.4" fill="currentColor" opacity="0.55" />
+      <circle cx="15.6" cy="15.4" r="0.8" fill="currentColor" opacity="0.5" />
+    </svg>
+
+  </button>
 </nav>
